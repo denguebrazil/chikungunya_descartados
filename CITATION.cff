@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite este software e informe o identificador do commit utilizado."
+title: "Chikungunya no Brasil: pontos de atenção nas notificações descartadas"
+type: software
+authors:
+  - family-names: "Araújo"
+    given-names: "Pedro Arthur da Silva"
+version: "3.1.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/denguebrazil/chikungunya_descartados"
